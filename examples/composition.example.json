@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "metadata": {
+    "title": "Tandava — example composition",
+    "author": "Composer schema demo",
+    "rationale": "Minimal illustration of the JSON shape the composer reads. Replace the placeholder media paths with your own rendered clips and images, run `python composer/composer.py path/to/this.json`, and get back a single MP4 chained with xfade transitions."
+  },
+  "output": {
+    "filename": "demo_output.mp4",
+    "size": [1920, 1080],
+    "fps": 30
+  },
+  "shots": [
+    {
+      "id": "title",
+      "kind": "title_card",
+      "duration": 3.0,
+      "lines": ["Your Project"],
+      "subtitle": "Tagline goes here"
+    },
+    {
+      "id": "thesis",
+      "kind": "thesis_card",
+      "duration": 4.0,
+      "body": [
+        "Line one — the headline thesis.",
+        "Line two — what makes it different.",
+        "Line three — proof, in one phrase."
+      ],
+      "footer": "footer line"
+    },
+    {
+      "id": "first_clip",
+      "kind": "clip",
+      "source": "clips/first_clip.mp4",
+      "trim_seconds": 4.0,
+      "caption": "1  /  Caption for the first rendered clip"
+    },
+    {
+      "id": "side_by_side",
+      "kind": "side_by_side",
+      "duration": 5.0,
+      "left": {
+        "source": "clips/baseline.mp4",
+        "label": "Baseline model"
+      },
+      "right": {
+        "source": "clips/improved.mp4",
+        "label": "Improved pipeline"
+      },
+      "footer": "Same source image, same prompt — different scaffold"
+    },
+    {
+      "id": "receipts",
+      "kind": "receipts_card",
+      "duration": 4.0,
+      "stats": [
+        { "number": "35", "label": "production renders" },
+        { "number": "0", "label": "label deformations" },
+        { "number": "8,360", "label": "credits spent" },
+        { "number": "3", "label": "domains shipped" }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro_card",
+      "duration": 3.0,
+      "lines": ["Thanks for watching"],
+      "subtitle": "github.com/your-account/your-project"
+    }
+  ],
+  "transitions": {
+    "default_kind": "fade",
+    "default_seconds": 0.8
+  }
+}

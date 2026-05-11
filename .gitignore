@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+output/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# Local credit ledger (never published)
+credit_log.jsonl
+
+# Composer scratch
+*.tmp.mp4
+.work/
